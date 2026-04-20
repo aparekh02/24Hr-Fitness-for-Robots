@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "cadenza-gym"
+version = "0.1.0"
+description = "Gymnasium environment and demo recorder for cadenza Go1 policy training"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Aksh Parekh", email = "akshparekh123@gmail.com" }]
+requires-python = ">=3.10"
+dependencies = [
+    "cadenza-lab",
+    "gymnasium>=0.29.0",
+    "numpy>=1.24.0",
+    "stable-baselines3>=2.3.0",
+    "torch>=2.0.0",
+]
+
+[project.urls]
+Repository = "https://github.com/akshparekh/cadenza-gym"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cadenza_gym*"]
