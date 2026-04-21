@@ -6,6 +6,10 @@
 
 ---
 
+The visual demo shows the **full RL pipeline** side-by-side: a terminal panel tracks the current phase (Demo Replay → Policy Rollout), action label, step counter, and a scrolling action log — all composited alongside the live Go1 sim:
+
+![demo](demo.gif)
+
 ## Install
 
 ```bash
